@@ -1,6 +1,9 @@
 {
-    "zip":  "NinjaSupreme-Windows.zip",
-    "sha256":  "a424cccb0d8f8b836f8ecddd41142d712cd9e8588aca131be62dfea2f2c49538",
-    "version":  "0.4.5",
-    "bytes":  38521829
+    "apkSha256":  "be3af8a6ecba684a59c7c25cd83ef73e65ff3b5b8563f83d72860e30129c90db",
+    "version":  "0.5.0",
+    "bytes":  38524770,
+    "apk":  "NinjaSupreme.apk",
+    "sha256":  "9a301f324f2ed107b767e8cccd84fefa66b1d03e2bfe97540775458f544a73c7",
+    "androidVersion":  "0.5.0",
+    "zip":  "NinjaSupreme-Windows.zip"
 }
